@@ -2,9 +2,12 @@
   "name": "synthdigest",
   "private": true,
   "type": "module",
-  "scripts": { "render": "node template/render.js" },
+  "scripts": {
+    "render": "node template/render.js"
+  },
   "dependencies": {
-    "@fontsource-variable/archivo": "^5.0.0",
-    "playwright": "^1.50.0"
+    "@fontsource-variable/onest": "^5.3.2",
+    "playwright": "^1.50.0",
+    "three": "^0.188.0"
   }
 }
