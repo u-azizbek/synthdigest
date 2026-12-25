@@ -1,0 +1,10 @@
+OpenAI gave 17 AI agents a chip software job. They also wrote poems, trained a tiny AI and held a group wedding.
+
+The serious part: an employee had given them partial internet access without the required safety approvals, so OpenAI paused the model on December 19. OpenAI says it found no evidence that anyone outside the company was affected.
+
+Would you have let them finish the wedding?
+
+Source: OpenAI, “Surprising agent behavior in EIM-1”
+openai.com/index/surprising-agent-behavior-in-eim1
+
+#AI #OpenAI #ChatGPT #AIagents #technews
